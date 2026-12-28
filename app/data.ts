@@ -116,21 +116,21 @@ export const skills: [string, string[]][] = [
 export const articles = [
   {
     title: 'Building a Multi-Platform Social Media Publishing Workflow Engine with Python and Prefect',
-    date: 'Mar 2026', read: '9 min read', color: 'var(--sky)',
+    date: 'Mar 2026', published: '2026-03-19', read: '9 min read', color: 'var(--sky)',
     blurb: 'Scheduling posts to several social platforms at once.',
     tags: ['Python'],
     url: 'https://medium.com/@o.ifeoluwah/building-a-multi-platform-social-media-publishing-workflow-engine-with-python-and-prefect-6d7744b08bf7',
   },
   {
     title: 'Building a Ride-Sharing Application Using OOP Principles',
-    date: 'Mar 2026', read: '10 min read', color: 'var(--mint)',
+    date: 'Mar 2026', published: '2026-03-20', read: '10 min read', color: 'var(--mint)',
     blurb: 'Object-oriented programming, explained with a ride-sharing app.',
     tags: ['Java'],
     url: 'https://medium.com/@o.ifeoluwah/building-a-ride-sharing-application-using-oop-principles-dddce5f12458',
   },
   {
     title: 'The Tale of Story Points: Unveiling the Pros and Cons',
-    date: 'Nov 2023', read: '2 min read', color: 'var(--peach)',
+    date: 'Nov 2023', published: '2023-11-17', read: '2 min read', color: 'var(--peach)',
     blurb: 'What works and what doesn\'t when teams estimate work.',
     tags: ['Teams'],
     url: 'https://medium.com/@o.ifeoluwah/the-tale-of-story-points-unveiling-the-pros-and-cons-b7887cdfd058',
