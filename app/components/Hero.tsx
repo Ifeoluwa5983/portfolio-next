@@ -55,14 +55,13 @@ export function Hero() {
             Ifeoluwa Dorcas Oluwafemi
           </motion.h1>
           <motion.p className="lead" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.2 }}>
-            Backend and AI engineer. For 7 years I&apos;ve built the parts of products that have to be right: payments, inventory,
-            permissions, and LLM workflows that real people depend on.
+            Backend and AI engineer with 7 years of experience building payments, online stores and AI features.
           </motion.p>
           <motion.div className="prompt" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.3 }}>
             <Typed lines={typedLines} />
             <a className="btn dark" href="#contact">Hire me</a>
           </motion.div>
-          <p className="meta">Lagos, Nigeria · works remote, UTC+1</p>
+          <p className="meta">Lagos, Nigeria · Remote</p>
           <motion.span className="size" aria-hidden="true" initial={{ opacity: 0, scale: 0.6 }} animate={{ opacity: 1, scale: 1 }} transition={{ ...spring, delay: 0.7 }}>
             Open to remote roles
           </motion.span>

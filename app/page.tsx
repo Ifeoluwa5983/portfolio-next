@@ -1,4 +1,4 @@
-import { articles, contact, figures, jobs, projects, skills, stack, careerStart, careerEnd } from './data';
+import { articles, contact, talks, figures, jobs, projects, skills, stack, careerStart, careerEnd } from './data';
 import { CountUp } from './components/CountUp';
 import { Hero } from './components/Hero';
 import { Marquee } from './components/Marquee';
@@ -22,6 +22,7 @@ export default function Home() {
             <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#writing">Writing</a></li>
+            <li><a href="#speaking">Speaking</a></li>
           </ul>
           <div className="right">
             <a className="btn" href={contact.github}>GitHub</a>
@@ -37,12 +38,12 @@ export default function Home() {
         <div className="wrap">
           <Reveal>
             <blockquote>
-              &ldquo;I treat a model&apos;s output like user input. It gets validated before it touches real data, and the system around it is built to fail safely.&rdquo;
-              <footer>How I build AI features</footer>
+              &ldquo;I build software that people can rely on.&rdquo;
+              <footer>How I work</footer>
             </blockquote>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="box big"><CountUp value={7} suffix=" yrs" /><span>building backends, since September 2019</span></div>
+            <div className="box big"><CountUp value={7} suffix=" yrs" /><span>building software</span></div>
           </Reveal>
         </div>
         <div className="wrap figs">
@@ -57,7 +58,7 @@ export default function Home() {
       <section className="band work" id="work">
         <div className="wrap">
           <Reveal className="head">
-            <h2>Explore what I&apos;ve built.<span className="dim">Most of it runs inside employers&apos; products.</span></h2>
+            <h2>Explore what I&apos;ve built</h2>
           </Reveal>
           <div className="grid">
             {projects.map((p, i) => <ProjectCard key={p.title} p={p} index={i} />)}
@@ -67,7 +68,7 @@ export default function Home() {
 
       <section className="band" id="experience">
         <div className="wrap">
-          <Reveal className="head"><h2>Experience<span className="dim">Commerce, EdTech, identity and healthcare.</span></h2></Reveal>
+          <Reveal className="head"><h2>Experience</h2></Reveal>
           <div className="rows">
             {jobs.map((j, i) => (
               <Reveal key={j.co} delay={i * 0.05}>
@@ -87,7 +88,7 @@ export default function Home() {
 
       <section className="band" id="skills" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <Reveal className="head"><h2>What I work with<span className="dim">Strongest in TypeScript, PHP and Python on PostgreSQL.</span></h2></Reveal>
+          <Reveal className="head"><h2>What I work with</h2></Reveal>
           <div className="skills">
             {skills.map(([h, list], i) => (
               <Reveal key={h} delay={(i % 3) * 0.08} className="box skill">
@@ -101,7 +102,7 @@ export default function Home() {
 
       <section className="band" id="writing" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <Reveal className="head"><h2>Writing<span className="dim">Notes from building things, on Medium.</span></h2></Reveal>
+          <Reveal className="head"><h2>Writing</h2></Reveal>
           <div className="articles">
             {articles.map((a, i) => (
               <Reveal key={a.url} delay={i * 0.08}>
@@ -124,11 +125,37 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="band" id="speaking" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <Reveal className="head"><h2>Speaking</h2></Reveal>
+          <div className="talks">
+            {talks.map((t, i) => (
+              <Reveal key={t.title} delay={i * 0.1}>
+                <article className="box talk" style={{ background: t.color }}>
+                  <a className="thumb-v" href={`https://www.youtube.com/watch?v=${t.video}`} target="_blank" rel="noopener noreferrer"
+                    style={{ backgroundImage: `url(https://i.ytimg.com/vi/${t.video}/hqdefault.jpg)` }} aria-label={`Watch ${t.title} on YouTube`}>
+                    <span className="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#111" /></svg></span>
+                    <span className="kind">{t.kind}</span>
+                  </a>
+                  <div className="txt">
+                    <span className="where">{t.org}</span>
+                    <h3>{t.title}</h3>
+                    <p>{t.text}</p>
+                    <div className="tags">{t.tags.map((x) => <span className="tag" key={x}>{x}</span>)}</div>
+                    <div><a className="btn" href={`https://www.youtube.com/watch?v=${t.video}`} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="band cta" id="contact">
         <div className="wrap">
           <Reveal>
             <h2>Let&apos;s build something that holds up</h2>
-            <p>I&apos;m looking for remote backend, full stack and AI engineering roles, and I can overlap with US Eastern hours.</p>
+            <p>Open to remote backend and AI roles.</p>
           </Reveal>
           <Reveal delay={0.1} className="btns">
             <a className="btn dark" href={`mailto:${contact.email}`}>{contact.email}</a>

@@ -18,7 +18,7 @@ export function ProjectCard({ p, index }: { p: Project; index: number }) {
         <span className="where">{p.where}</span>
         <h3>{p.title}</h3>
         <p>{p.body}</p>
-        <ul>{p.points.map((x) => <li key={x}>{x}</li>)}</ul>
+        {p.points.length > 0 && <ul>{p.points.map((x) => <li key={x}>{x}</li>)}</ul>}
         <div className="tags">{p.tags.map((t) => <span className="tag" key={t}>{t}</span>)}</div>
         {p.link && <div><a className="btn" href={p.link}>View on GitHub</a></div>}
       </div>
