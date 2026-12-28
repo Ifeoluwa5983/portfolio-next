@@ -69,7 +69,7 @@ export function Hero() {
 
         <motion.div className="right-col" aria-hidden="true" style={{ y: rightY }}
           initial={{ opacity: 0, x: 80, rotate: 8 }} animate={{ opacity: 1, x: 0, rotate: 2 }} transition={{ ...spring, delay: 0.45 }}>
-          <motion.div className="box float stat" animate={bob(0.6)} whileHover={{ rotate: 3, scale: 1.04 }}>380,000<small>merchants on Bumpa</small></motion.div>
+          <motion.div className="box float stat" animate={bob(0.6)} whileHover={{ rotate: 3, scale: 1.04 }}>20% → 5%<small>API timeouts</small></motion.div>
           <motion.div className="box float" animate={bob(1.8)}><span className="lbl">tests</span><b>27 passing</b></motion.div>
           <motion.svg className="db" viewBox="0 0 86 100" animate={{ rotate: [0, -6, 0, 6, 0] }} transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}>
             <path d="M3 18v64c0 9 18 15 40 15s40-6 40-15V18" fill="#f3f2ee" stroke="#111" strokeWidth="3" />

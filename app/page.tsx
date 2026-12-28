@@ -1,5 +1,6 @@
 import { articles, contact, talks, figures, jobs, projects, skills, stack, careerStart, careerEnd } from './data';
 import { CountUp } from './components/CountUp';
+import { JsonLd } from './components/JsonLd';
 import { Hero } from './components/Hero';
 import { Marquee } from './components/Marquee';
 import { ProjectCard } from './components/ProjectCard';
@@ -13,6 +14,7 @@ const pct = (n: number) => Number(((n / total) * 100).toFixed(1));
 export default function Home() {
   return (
     <>
+      <JsonLd />
       <ScrollProgress />
       <nav>
         <div className="wrap">
@@ -49,7 +51,7 @@ export default function Home() {
         <div className="wrap figs">
           {figures.map((f, i) => (
             <Reveal key={f.label} delay={i * 0.08} className="box fig">
-              <CountUp value={f.value} suffix={f.suffix} /><span>{f.label}</span>
+              <CountUp value={f.value} prefix={'prefix' in f ? f.prefix : ''} suffix={f.suffix} /><span>{f.label}</span>
             </Reveal>
           ))}
         </div>

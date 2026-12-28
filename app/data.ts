@@ -15,8 +15,8 @@ export const typedLines = [
 export const stack = ['TypeScript', 'Node.js', 'NestJS', 'PHP', 'Laravel', 'Python', 'Django', 'Java', 'PostgreSQL', 'Redis', 'OpenAI', 'Claude', 'Docker', 'AWS'];
 
 export const figures = [
-  { value: 380000, suffix: '', label: 'merchants on Bumpa' },
-  { value: 100000, suffix: '+', label: 'requests a day at Bumpa' },
+  { value: 5, suffix: '', label: 'companies worked with' },
+  { value: 5, prefix: '20% → ', suffix: '%', label: 'API timeouts and memory errors' },
   { value: 40, suffix: '%+', label: 'faster APIs at PaveHQ' },
 ];
 

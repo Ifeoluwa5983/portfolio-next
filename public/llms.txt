@@ -1,0 +1,38 @@
+# Ifeoluwa Dorcas Oluwafemi
+
+> Backend and AI engineer based in Lagos, Nigeria (UTC+1) with 7 years of experience building payments, online stores and AI features. Open to remote backend and AI engineering roles.
+
+## About
+- Name: Ifeoluwa Dorcas Oluwafemi (also Ifeoluwa Oluwafemi). Pronouns: she/her.
+- Role: Backend and AI engineer, currently Full Stack Engineer at Bumpa (since Jan 2026).
+- Strongest in: TypeScript, Node.js, NestJS, PHP, Laravel, Python, Django, Java, PostgreSQL.
+- Also works with: Redis, MySQL, OpenAI, Claude, MCP, Paystack, Stripe, AWS, Docker.
+
+## Experience
+- Full Stack Engineer, Bumpa (Jan 2026 - now): storefronts, orders and inventory for an online selling platform for small businesses.
+- Senior Backend Engineer, PaveHQ (Apr 2023 - Dec 2025): payments, APIs and AI features for an education platform with 5,000+ users.
+- Senior Software Engineer, Enyata (Apr 2022 - Mar 2023): identity verification and risk checking system.
+- Backend Engineer, Integrated Software Services (Apr 2021 - Mar 2022): made Java services faster and more stable.
+- Software Engineer, Semicolon Africa (Sep 2019 - Mar 2021): Java services running in the cloud.
+
+## Selected work
+- [Threadline](https://github.com/Ifeoluwa5983/aiconnect-shop-mcp): an AI shop assistant that searches a shop, checks stock and places orders; never sells the same last item twice.
+- Inventory copying for large stores (Bumpa): rebuilt to run in small batches so large stores copy without errors.
+- AI counsellor matching (PaveHQ): AI workflows that clean counsellor data and match counsellors to students, saving days of manual work every week.
+- Reliable payments (PaveHQ and Washay): payment flows that stay accurate even when a provider responds late or twice.
+
+## Writing
+- [Building a Multi-Platform Social Media Publishing Workflow Engine with Python and Prefect](https://medium.com/@o.ifeoluwah/building-a-multi-platform-social-media-publishing-workflow-engine-with-python-and-prefect-6d7744b08bf7)
+- [Building a Ride-Sharing Application Using OOP Principles](https://medium.com/@o.ifeoluwah/building-a-ride-sharing-application-using-oop-principles-dddce5f12458)
+- [The Tale of Story Points: Unveiling the Pros and Cons](https://medium.com/@o.ifeoluwah/the-tale-of-story-points-unveiling-the-pros-and-cons-b7887cdfd058)
+
+## Speaking
+- [Software Design Patterns](https://www.youtube.com/watch?v=rT3_qBXA9rc), engineering workshop at Enyata.
+- [Learn Node.js Backend](https://www.youtube.com/watch?v=JmpR_rSz0fs), workshop for Women Techmakers Ethiopia.
+
+## Contact
+- Website: https://ifeoluwadorcas.com
+- Email: o.ifeoluwah@gmail.com
+- GitHub: https://github.com/Ifeoluwa5983
+- LinkedIn: https://linkedin.com/in/ifeoluwa-oluwafemi/
+- Medium: https://medium.com/@o.ifeoluwah
