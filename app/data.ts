@@ -143,11 +143,13 @@ export const talks = [
     text: 'How to structure code so it stays easy to change.',
     tags: ['Software design'],
     video: 'rT3_qBXA9rc',
+    uploaded: '2023-08-23',
   },
   {
     kind: 'Workshop', title: 'Learn Node.js Backend', org: 'Women Techmakers Ethiopia', color: 'var(--mint)',
     text: 'A beginner-friendly introduction to building backends.',
     tags: ['Node.js'],
     video: 'JmpR_rSz0fs',
+    uploaded: '2025-06-15',
   },
 ];

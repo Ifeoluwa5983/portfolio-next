@@ -1,4 +1,4 @@
-import { articles, contact, jobs } from '../data';
+import { articles, contact, jobs, talks } from '../data';
 import { siteDescription, siteName, siteUrl } from '../site';
 
 const person = {
@@ -33,6 +33,9 @@ const graph = {
       isPartOf: { '@id': `${siteUrl}/#website` }, mainEntity: { '@id': `${siteUrl}/#person` } },
     ...articles.map((a) => ({ '@type': 'BlogPosting', headline: a.title, url: a.url, description: a.blurb, datePublished: a.published,
       author: { '@id': `${siteUrl}/#person` }, publisher: { '@type': 'Organization', name: 'Medium' } })),
+    ...talks.map((t) => ({ '@type': 'VideoObject', name: t.title, description: t.text, uploadDate: t.uploaded,
+      thumbnailUrl: `https://i.ytimg.com/vi/${t.video}/hqdefault.jpg`, contentUrl: `https://www.youtube.com/watch?v=${t.video}`,
+      embedUrl: `https://www.youtube.com/embed/${t.video}`, creator: { '@id': `${siteUrl}/#person` } })),
     { '@type': 'FAQPage', mainEntity: [
       { '@type': 'Question', name: 'Who is Ifeoluwa Dorcas Oluwafemi?', acceptedAnswer: { '@type': 'Answer',
         text: 'Ifeoluwa Dorcas Oluwafemi is a backend and AI engineer based in Lagos, Nigeria, with 7 years of experience building payments, online stores and AI features.' } },
