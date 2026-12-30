@@ -55,7 +55,7 @@ export function Hero() {
             Ifeoluwa Dorcas Oluwafemi
           </motion.h1>
           <motion.p className="lead" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.2 }}>
-            Backend and AI engineer with 7 years of experience building payments, online stores and AI features.
+            Senior backend and AI engineer in Lagos, Nigeria. 7 years building payments, fintech and e-commerce systems with Node.js, NestJS and Laravel.
           </motion.p>
           <motion.div className="prompt" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ ...spring, delay: 0.3 }}>
             <Typed lines={typedLines} />
