@@ -168,7 +168,7 @@ export default function Home() {
 
       <footer className="site">
         <div className="wrap">
-          <div className="brand">Ifeoluwa Dorcas Oluwafemi</div>
+          <div className="brand">Ifeoluwa Oluwafemi</div>
           <div><h4>Work</h4><ul><li><a href="#work">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li></ul></div>
           <div><h4>Code</h4><ul><li><a href={contact.github}>GitHub</a></li><li><a href={contact.shop}>Threadline MCP shop</a></li><li><a href={contact.medium}>Medium</a></li></ul></div>
           <div><h4>Contact</h4><ul><li><a href={`mailto:${contact.email}`}>{contact.email}</a></li><li><a href={contact.linkedin}>LinkedIn</a></li></ul></div>
